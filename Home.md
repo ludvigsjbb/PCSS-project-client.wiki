@@ -1,1 +1,4 @@
-Welcome to the slick2d-eclipse-seed wiki!
+Made by:
+
+ludvigsjbb - Janis Ludvigs Berzins-Berizits
+
